@@ -1,0 +1,19 @@
+﻿Metric,Value
+Total images discovered,12739.0
+Images OCR succeeded (status=ok),12561.0
+Images skipped (tiny icon/emoji <100px),177.0
+Empty fake article folders,22.0
+Total non-empty articles,7894.0
+Valid articles (Exp A - Raw OCR),3110.0
+"Valid Real News articles (label=0, Exp A)",844.0
+"Valid Fake News articles (label=1, Exp A)",2266.0
+Valid articles (Exp B - Watermark-Scrubbed),3109.0
+"Valid Real News articles (label=0, Exp B)",843.0
+"Valid Fake News articles (label=1, Exp B)",2266.0
+Real articles with watermark/stamp (%),2.73
+Fake articles with watermark/stamp (%),12.05
+Real avg word count (Exp A),6.97
+Fake avg word count (Exp A),63.51
+Real avg Devanagari ratio,1.0
+Fake avg Devanagari ratio,1.0
+Duplicate cleaned texts (Exp A),42.0

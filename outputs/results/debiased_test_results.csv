@@ -1,0 +1,6 @@
+﻿Experiment,Model,Model_Slug,Test_Samples,Accuracy,Precision_Fake,Recall_Fake,F1_Fake,F1_Macro,F1_Weighted,ROC_AUC,TN_Real_as_Real,FP_Real_as_Fake,FN_Fake_as_Real,TP_Fake_as_Fake
+Exp_B_Marathi_Debiased,Random Forest,random_forest,467,0.9079,0.9806,0.8912,0.9337,0.8914,0.9107,0.9655,121,6,37,303
+Exp_B_Marathi_Debiased,Logistic Regression,logistic_regression,467,0.9079,0.9626,0.9088,0.9349,0.8887,0.9098,0.9676,115,12,31,309
+Exp_B_Marathi_Debiased,Support Vector Machine (SVM),svm,467,0.9122,0.9259,0.9559,0.9407,0.886,0.9109,0.9668,101,26,15,325
+Exp_B_Marathi_Debiased,XGBoost,xgboost,467,0.8801,0.983,0.85,0.9117,0.8625,0.8849,0.9457,122,5,51,289
+Exp_B_Marathi_Debiased,Decision Tree,decision_tree,467,0.8672,0.9572,0.8559,0.9037,0.845,0.8718,0.8705,114,13,49,291

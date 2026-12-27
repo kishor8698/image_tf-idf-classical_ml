@@ -1,0 +1,135 @@
+{
+  "class_convention": {
+    "0": "Real News (REAL)",
+    "1": "Fake News (FAKE)"
+  },
+  "text_scope": "Marathi/Devanagari-ONLY (all English/Latin & digits stripped; min_words=2)",
+  "ocr_engine": "Tesseract (mar+eng, oem=1, psm=3)",
+  "total_images_discovered": 12739,
+  "image_status_counts": {
+    "ok": 12561,
+    "skipped_tiny": 177,
+    "error_open:OSError": 1
+  },
+  "empty_fake_article_folders": 22,
+  "total_non_empty_articles": 7894,
+  "valid_articles_raw_experiment": 3110,
+  "valid_articles_debiased_experiment": 3109,
+  "raw_valid_class_counts": {
+    "Real News (0)": 844,
+    "Fake News (1)": 2266
+  },
+  "debiased_valid_class_counts": {
+    "Real News (0)": 843,
+    "Fake News (1)": 2266
+  },
+  "per_class_stats_valid_raw": {
+    "Real News (0)": {
+      "count": 844,
+      "avg_words_raw": 6.97,
+      "median_words_raw": 6.0,
+      "avg_devanagari_ratio": 1.0,
+      "pct_with_watermark_or_stamp": 2.73,
+      "pct_with_devanagari": 100.0
+    },
+    "Fake News (1)": {
+      "count": 2266,
+      "avg_words_raw": 63.51,
+      "median_words_raw": 32.0,
+      "avg_devanagari_ratio": 1.0,
+      "pct_with_watermark_or_stamp": 12.05,
+      "pct_with_devanagari": 100.0
+    }
+  },
+  "top_watermark_or_stamp_terms": {
+    "Real News": [
+      [
+        "देशदूत",
+        18
+      ],
+      [
+        "सार्वमत",
+        13
+      ],
+      [
+        "शिल्पकार विकासाचा",
+        13
+      ],
+      [
+        "लोकमत",
+        3
+      ],
+      [
+        "चुकीचे",
+        1
+      ],
+      [
+        "अफवा",
+        1
+      ]
+    ],
+    "Fake News": [
+      [
+        "खोटा",
+        74
+      ],
+      [
+        "लोकमत",
+        32
+      ],
+      [
+        "सकाळ",
+        29
+      ],
+      [
+        "अफवा",
+        28
+      ],
+      [
+        "भ्रामक",
+        26
+      ],
+      [
+        "चुकीचा",
+        23
+      ],
+      [
+        "खोट्या",
+        21
+      ],
+      [
+        "दिशाभूल",
+        18
+      ],
+      [
+        "खोटी",
+        15
+      ],
+      [
+        "चुकीचे",
+        12
+      ],
+      [
+        "चुकीची",
+        11
+      ],
+      [
+        "लोकसत्ता",
+        10
+      ],
+      [
+        "खोटे",
+        8
+      ],
+      [
+        "निराधार",
+        5
+      ],
+      [
+        "खोटं",
+        3
+      ]
+    ]
+  },
+  "exact_duplicate_clean_texts_raw": 42
+}

@@ -1,0 +1,6 @@
+﻿Experiment,Model,Model_Slug,CV_Mean_F1_Macro,CV_Std_F1_Macro,Val_Accuracy,Val_Precision_Fake,Val_Recall_Fake,Val_F1_Fake,Val_F1_Macro,Val_ROC_AUC,TFIDF_Vocab_Size,Train_Time_Sec,Best_Params
+Exp_B_Marathi_Debiased,Random Forest,random_forest,0.8862,0.0167,0.897,0.971,0.8853,0.9262,0.878,0.9465,10000,107.88,"{""clf__max_depth"": null, ""clf__min_samples_leaf"": 1, ""clf__n_estimators"": 350, ""tfidf__max_features"": 10000}"
+Exp_B_Marathi_Debiased,Logistic Regression,logistic_regression,0.8886,0.0103,0.8906,0.9502,0.8971,0.9228,0.8673,0.9432,7957,7.52,"{""clf__C"": 5.0, ""tfidf__ngram_range"": [1, 1]}"
+Exp_B_Marathi_Debiased,Decision Tree,decision_tree,0.8666,0.0122,0.867,0.9572,0.8559,0.9037,0.8442,0.8743,15124,31.64,"{""clf__max_depth"": 50, ""clf__min_samples_leaf"": 1, ""tfidf__max_features"": 20000}"
+Exp_B_Marathi_Debiased,Support Vector Machine (SVM),svm,0.881,0.0072,0.8755,0.8983,0.9353,0.9164,0.8364,0.9435,7957,7.57,"{""clf__estimator__C"": 0.5, ""tfidf__ngram_range"": [1, 1]}"
+Exp_B_Marathi_Debiased,XGBoost,xgboost,0.8651,0.0134,0.8541,0.9658,0.8294,0.8924,0.8329,0.9313,15000,166.78,"{""clf__colsample_bytree"": 0.8, ""clf__learning_rate"": 0.1, ""clf__max_depth"": 6, ""clf__n_estimators"": 300, ""clf__subsample"": 0.8, ""tfidf__max_features"": 15000}"

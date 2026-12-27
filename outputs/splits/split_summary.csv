@@ -1,0 +1,5 @@
+﻿Split,Total_Articles,Pct_of_Dataset,Real_News_0,Real_Pct,Fake_News_1,Fake_Pct,Valid_in_Debiased_Ablation
+Train (70%),2177,70.0,591,27.15,1586,72.85,2176
+Validation (15%),466,14.98,126,27.04,340,72.96,466
+Test (15%),467,15.02,127,27.19,340,72.81,467
+Total,3110,100.0,844,27.14,2266,72.86,3109

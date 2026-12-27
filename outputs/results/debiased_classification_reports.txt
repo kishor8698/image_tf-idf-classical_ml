@@ -1,0 +1,74 @@
+EXPERIMENT: Exp_B_Marathi_Debiased
+Test set size: 467 articles (Real News [0] = 127, Fake News [1] = 340)
+Positive class: 1 = Fake News | Negative class: 0 = Real News
+==============================================================================
+
+Model: Support Vector Machine (SVM)
+------------------------------------------------------------------------------
+               precision    recall  f1-score   support
+
+Real News (0)     0.8707    0.7953    0.8313       127
+Fake News (1)     0.9259    0.9559    0.9407       340
+
+     accuracy                         0.9122       467
+    macro avg     0.8983    0.8756    0.8860       467
+ weighted avg     0.9109    0.9122    0.9109       467
+
+ROC-AUC (Fake News = 1): 0.9668
+Confusion Matrix [rows=Actual, cols=Predicted]: TN=101, FP=26, FN=15, TP=325
+
+Model: Random Forest
+------------------------------------------------------------------------------
+               precision    recall  f1-score   support
+
+Real News (0)     0.7658    0.9528    0.8491       127
+Fake News (1)     0.9806    0.8912    0.9337       340
+
+     accuracy                         0.9079       467
+    macro avg     0.8732    0.9220    0.8914       467
+ weighted avg     0.9222    0.9079    0.9107       467
+
+ROC-AUC (Fake News = 1): 0.9655
+Confusion Matrix [rows=Actual, cols=Predicted]: TN=121, FP=6, FN=37, TP=303
+
+Model: Decision Tree
+------------------------------------------------------------------------------
+               precision    recall  f1-score   support
+
+Real News (0)     0.6994    0.8976    0.7862       127
+Fake News (1)     0.9572    0.8559    0.9037       340
+
+     accuracy                         0.8672       467
+    macro avg     0.8283    0.8768    0.8450       467
+ weighted avg     0.8871    0.8672    0.8718       467
+
+ROC-AUC (Fake News = 1): 0.8705
+Confusion Matrix [rows=Actual, cols=Predicted]: TN=114, FP=13, FN=49, TP=291
+
+Model: Logistic Regression
+------------------------------------------------------------------------------
+               precision    recall  f1-score   support
+
+Real News (0)     0.7877    0.9055    0.8425       127
+Fake News (1)     0.9626    0.9088    0.9349       340
+
+     accuracy                         0.9079       467
+    macro avg     0.8751    0.9072    0.8887       467
+ weighted avg     0.9150    0.9079    0.9098       467
+
+ROC-AUC (Fake News = 1): 0.9676
+Confusion Matrix [rows=Actual, cols=Predicted]: TN=115, FP=12, FN=31, TP=309
+
+Model: XGBoost
+------------------------------------------------------------------------------
+               precision    recall  f1-score   support
+
+Real News (0)     0.7052    0.9606    0.8133       127
+Fake News (1)     0.9830    0.8500    0.9117       340
+
+     accuracy                         0.8801       467
+    macro avg     0.8441    0.9053    0.8625       467
+ weighted avg     0.9074    0.8801    0.8849       467
+
+ROC-AUC (Fake News = 1): 0.9457
+Confusion Matrix [rows=Actual, cols=Predicted]: TN=122, FP=5, FN=51, TP=289

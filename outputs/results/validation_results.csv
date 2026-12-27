@@ -1,0 +1,6 @@
+﻿Experiment,Model,Model_Slug,CV_Mean_F1_Macro,CV_Std_F1_Macro,Val_Accuracy,Val_Precision_Fake,Val_Recall_Fake,Val_F1_Fake,Val_F1_Macro,Val_ROC_AUC,TFIDF_Vocab_Size,Train_Time_Sec,Best_Params
+Exp_A_Marathi_Only,Random Forest,random_forest,0.8857,0.0165,0.8927,0.9708,0.8794,0.9228,0.8734,0.9454,10000,58.83,"{""clf__max_depth"": null, ""clf__min_samples_leaf"": 1, ""clf__n_estimators"": 350, ""tfidf__max_features"": 10000}"
+Exp_A_Marathi_Only,Logistic Regression,logistic_regression,0.8923,0.01,0.8948,0.9422,0.9118,0.9268,0.8702,0.9426,15187,7.67,"{""clf__C"": 5.0, ""tfidf__ngram_range"": [1, 2]}"
+Exp_A_Marathi_Only,Decision Tree,decision_tree,0.8646,0.0203,0.8627,0.951,0.8559,0.9009,0.8386,0.8651,15187,31.66,"{""clf__max_depth"": 50, ""clf__min_samples_leaf"": 1, ""tfidf__max_features"": 20000}"
+Exp_A_Marathi_Only,XGBoost,xgboost,0.8624,0.0224,0.8541,0.9658,0.8294,0.8924,0.8329,0.9297,15000,177.97,"{""clf__colsample_bytree"": 0.8, ""clf__learning_rate"": 0.1, ""clf__max_depth"": 6, ""clf__n_estimators"": 300, ""clf__subsample"": 0.8, ""tfidf__max_features"": 15000}"
+Exp_A_Marathi_Only,Support Vector Machine (SVM),svm,0.8853,0.0209,0.867,0.8861,0.9382,0.9114,0.8221,0.942,15187,10.19,"{""clf__estimator__C"": 0.5, ""tfidf__ngram_range"": [1, 2]}"

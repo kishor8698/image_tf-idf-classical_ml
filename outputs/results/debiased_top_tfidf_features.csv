@@ -1,0 +1,101 @@
+﻿Model,Predicted_Class,Term,Weight
+Logistic Regression,Fake News (1),आहे,11.0756
+Logistic Regression,Fake News (1),के,6.2814
+Logistic Regression,Fake News (1),व्हिडिओ,5.7068
+Logistic Regression,Fake News (1),यांनी,4.8427
+Logistic Regression,Fake News (1),में,4.6964
+Logistic Regression,Fake News (1),व्हायरल,4.6251
+Logistic Regression,Fake News (1),है,4.6107
+Logistic Regression,Fake News (1),से,3.9819
+Logistic Regression,Fake News (1),आहेत,3.8905
+Logistic Regression,Fake News (1),को,3.7097
+Logistic Regression,Fake News (1),आणि,3.5814
+Logistic Regression,Fake News (1),ने,3.3546
+Logistic Regression,Fake News (1),हा,3.3509
+Logistic Regression,Fake News (1),रोजी,3.2921
+Logistic Regression,Fake News (1),की,3.2885
+Logistic Regression,Fake News (1),पर,3.2304
+Logistic Regression,Fake News (1),केले,3.1467
+Logistic Regression,Fake News (1),का,3.042
+Logistic Regression,Fake News (1),द,2.9197
+Logistic Regression,Fake News (1),मध्ये,2.8786
+Logistic Regression,Fake News (1),ल,2.858
+Logistic Regression,Fake News (1),भारतीय,2.7942
+Logistic Regression,Fake News (1),असून,2.7613
+Logistic Regression,Fake News (1),या,2.6551
+Logistic Regression,Fake News (1),तो,2.6359
+Logistic Regression,Real News (0),काय,-2.8134
+Logistic Regression,Real News (0),राज,-2.4647
+Logistic Regression,Real News (0),निकाल,-2.3939
+Logistic Regression,Real News (0),जिद्द,-2.2112
+Logistic Regression,Real News (0),महाराष्ट्र,-2.1625
+Logistic Regression,Real News (0),मंत्री,-2.1123
+Logistic Regression,Real News (0),राज्य,-2.0679
+Logistic Regression,Real News (0),अन्,-2.0255
+Logistic Regression,Real News (0),आयोग,-1.9892
+Logistic Regression,Real News (0),गे,-1.9714
+Logistic Regression,Real News (0),अत्याचार,-1.9687
+Logistic Regression,Real News (0),कशी,-1.8272
+Logistic Regression,Real News (0),तुझी,-1.7537
+Logistic Regression,Real News (0),सुरु,-1.7325
+Logistic Regression,Real News (0),न्युज,-1.6911
+Logistic Regression,Real News (0),निर्वाचन,-1.6885
+Logistic Regression,Real News (0),प्रतिक्रिया,-1.6874
+Logistic Regression,Real News (0),ठं,-1.6853
+Logistic Regression,Real News (0),सोडणार,-1.682
+Logistic Regression,Real News (0),पवारांना,-1.6698
+Logistic Regression,Real News (0),मुर्यमंत्री,-1.6275
+Logistic Regression,Real News (0),अपडेट,-1.6149
+Logistic Regression,Real News (0),ष्ट,-1.6015
+Logistic Regression,Real News (0),सरकारला,-1.581
+Logistic Regression,Real News (0),काढत,-1.5611
+Support Vector Machine (SVM),Fake News (1),आहे,3.2266
+Support Vector Machine (SVM),Fake News (1),के,1.72
+Support Vector Machine (SVM),Fake News (1),व्हिडिओ,1.4476
+Support Vector Machine (SVM),Fake News (1),यांनी,1.3666
+Support Vector Machine (SVM),Fake News (1),में,1.3324
+Support Vector Machine (SVM),Fake News (1),है,1.3066
+Support Vector Machine (SVM),Fake News (1),व्हायरल,1.2629
+Support Vector Machine (SVM),Fake News (1),आहेत,1.1864
+Support Vector Machine (SVM),Fake News (1),से,1.1496
+Support Vector Machine (SVM),Fake News (1),आणि,1.1121
+Support Vector Machine (SVM),Fake News (1),को,1.0266
+Support Vector Machine (SVM),Fake News (1),हा,0.9937
+Support Vector Machine (SVM),Fake News (1),की,0.9746
+Support Vector Machine (SVM),Fake News (1),रोजी,0.9293
+Support Vector Machine (SVM),Fake News (1),पर,0.8808
+Support Vector Machine (SVM),Fake News (1),ने,0.8794
+Support Vector Machine (SVM),Fake News (1),भारतीय,0.8783
+Support Vector Machine (SVM),Fake News (1),केले,0.8782
+Support Vector Machine (SVM),Fake News (1),का,0.853
+Support Vector Machine (SVM),Fake News (1),असून,0.821
+Support Vector Machine (SVM),Fake News (1),फोटो,0.8059
+Support Vector Machine (SVM),Fake News (1),मध्ये,0.7906
+Support Vector Machine (SVM),Fake News (1),या,0.7882
+Support Vector Machine (SVM),Fake News (1),करण्यात,0.7651
+Support Vector Machine (SVM),Fake News (1),होती,0.7587
+Support Vector Machine (SVM),Real News (0),काय,-0.8234
+Support Vector Machine (SVM),Real News (0),निकाल,-0.697
+Support Vector Machine (SVM),Real News (0),महाराष्ट्र,-0.6946
+Support Vector Machine (SVM),Real News (0),राज,-0.656
+Support Vector Machine (SVM),Real News (0),मंत्री,-0.5919
+Support Vector Machine (SVM),Real News (0),अन्,-0.5712
+Support Vector Machine (SVM),Real News (0),अत्याचार,-0.5703
+Support Vector Machine (SVM),Real News (0),आयोग,-0.57
+Support Vector Machine (SVM),Real News (0),राज्य,-0.5681
+Support Vector Machine (SVM),Real News (0),ठं,-0.5543
+Support Vector Machine (SVM),Real News (0),जिद्द,-0.5482
+Support Vector Machine (SVM),Real News (0),कशी,-0.5425
+Support Vector Machine (SVM),Real News (0),गे,-0.5326
+Support Vector Machine (SVM),Real News (0),सुरु,-0.4995
+Support Vector Machine (SVM),Real News (0),निर्वाचन,-0.4741
+Support Vector Machine (SVM),Real News (0),जिल्ह्यांना,-0.4546
+Support Vector Machine (SVM),Real News (0),सोडणार,-0.4492
+Support Vector Machine (SVM),Real News (0),प्रतिक्रिया,-0.4479
+Support Vector Machine (SVM),Real News (0),पवारांना,-0.4478
+Support Vector Machine (SVM),Real News (0),कधी,-0.4414
+Support Vector Machine (SVM),Real News (0),सहन,-0.4327
+Support Vector Machine (SVM),Real News (0),कोठडी,-0.4321
+Support Vector Machine (SVM),Real News (0),ष्ट,-0.432
+Support Vector Machine (SVM),Real News (0),आयुक्त,-0.4301
+Support Vector Machine (SVM),Real News (0),स्व,-0.4192
