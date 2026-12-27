@@ -122,12 +122,6 @@ visual/
 
 ---
 
-## Key Research Notes to Discuss with Your Ph.D. Guide
-
-1. **Impact of Removing English Leakage:** Filtering strictly to Marathi/Devanagari lowered Logistic Regression's Macro-F1 from `0.9426` (mixed English+Marathi with `fact check`, `false`, `lokmat.com`) to a more realistic **`0.8949`** (`ROC-AUC = 0.9688`) — removing artificial English stamp/watermark shortcuts.
-2. **Embedded Hindi in Devanagari Script:** In `outputs/figures/top_tfidf_terms.png`, top Fake-class terms include genuine claim cues (`व्हिडिओ`, `व्हायरल`) alongside Hindi function words (`के`, `में`, `है`, `से`, `को`) because many Fake-news fact-check folders contain Hindi Devanagari social-media posts. Filtering strictly to Marathi-language sentences (via language ID) is a strong next-step refinement for your thesis.
-3. **Document-Length Asymmetry:** Real news thumbnails average ~7 Marathi words, whereas Fake news multi-image fact-check screenshots average ~63.5 Marathi words.
-
 ---
 
 ## How to Re-Run Every Step
