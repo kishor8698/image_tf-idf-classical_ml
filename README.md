@@ -1,7 +1,5 @@
-<<<<<<< HEAD
 # image_tf-idf-classical_ml
  The objective is to extract meaningful text features from Marathi news articles using TF-IDF and train the following Machine Learning algorithms:  1. Support Vector Machine (SVM) 2. Random Forest 3. Decision Tree 4. Logistic Regression 5. XGBoost
-=======
 # Marathi-Only Fake News Detection from Images (OCR + TF-IDF + Traditional ML)
 
 A clean, reproducible, leakage-free research pipeline that extracts text from Marathi news images using Tesseract OCR, filters strictly to **Marathi / Devanagari-only text** (removing ALL English/Latin text, URLs, digits, and punctuation), transforms text with a Devanagari-safe **TF-IDF** vectorizer inside scikit-learn `Pipeline`s, and trains/evaluates five traditional machine learning classifiers:
@@ -146,4 +144,3 @@ venv\Scripts\python.exe -X utf8 src\evaluate_models.py
 ```
 
 Key deliverable to present to your Ph.D. research guide: **`outputs\results\research_summary.xlsx`** and figures inside **`outputs\figures\`**.
->>>>>>> e77bbb1 (Initial commit: add TF-IDF and classical ML project)
